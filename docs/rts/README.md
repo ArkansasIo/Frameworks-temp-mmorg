@@ -1,0 +1,2 @@
+# RTS MMO expansion
+Browser prototype uses ES modules and Canvas; existing Android RPG code is preserved. Local simulation supports movement, training, construction, gathering, combat, research and local saves. Buildings currently have no production prerequisites; faction catalog is descriptive. No live multiplayer, authentication, fog of war, naval pathfinding or authoritative persistence yet. Future server integration must validate commands and own simulation state.
